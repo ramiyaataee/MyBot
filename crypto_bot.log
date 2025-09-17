@@ -1,0 +1,210 @@
+2025-09-16 17:59:31,230 - root - ERROR - Error fetching CoinGecko ticker for BTCUSDT: 404 Client Error: Not Found for url: https://api.coingecko.com/api/v3/coins/btc
+2025-09-16 17:59:32,983 - root - ERROR - Error generating signal for BTCUSDT: 'list' object has no attribute 'price'
+2025-09-16 18:00:07,986 - root - ERROR - Error fetching Binance klines for BTCUSDT: binance GET https://api.binance.com/api/v3/klines?interval=1h&limit=100&symbol=BTCUSDT
+2025-09-16 23:50:23,615 - telegram_notify - INFO - Telegram notifications disabled (missing token/chat_id)
+2025-09-16 23:50:23,639 - engine - INFO - Generating signal for BTCUSDT on 4h
+2025-09-16 23:50:33,973 - engine - INFO - Valid signal generated for BTCUSDT: BUY at 116741.99
+2025-09-16 23:50:33,974 - engine - INFO - Generating signal for ETHUSDT on 4h
+2025-09-16 23:50:36,731 - engine - INFO - No valid signal parameters found for ETHUSDT
+2025-09-16 23:50:36,732 - engine - INFO - Generating signal for ADAUSDT on 4h
+2025-09-16 23:50:39,068 - engine - INFO - No valid signal parameters found for ADAUSDT
+2025-09-16 23:50:39,069 - engine - INFO - Generating signal for DOTUSDT on 4h
+2025-09-16 23:50:41,367 - engine - INFO - No valid signal parameters found for DOTUSDT
+2025-09-16 23:50:41,368 - engine - INFO - Generating signal for LINKUSDT on 4h
+2025-09-16 23:50:44,129 - engine - INFO - No valid signal parameters found for LINKUSDT
+2025-09-16 23:50:44,130 - engine - INFO - Generating signal for LTCUSDT on 4h
+2025-09-16 23:50:45,240 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:46,613 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:48,957 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:48,957 - fetcher - ERROR - Failed to fetch CoinGecko data for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:48,959 - fetcher - WARNING - CoinGecko fetch failed for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:48,960 - fetcher - WARNING - Only got data from 1 source(s) for LTCUSDT
+2025-09-16 23:50:50,006 - engine - INFO - No valid signal parameters found for LTCUSDT
+2025-09-16 23:50:50,006 - engine - INFO - Generating signal for BCHUSDT on 4h
+2025-09-16 23:50:50,920 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:52,303 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:54,736 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:54,736 - fetcher - ERROR - Failed to fetch CoinGecko data for BCHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:54,745 - fetcher - WARNING - CoinGecko fetch failed for BCHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:54,750 - fetcher - WARNING - Only got data from 1 source(s) for BCHUSDT
+2025-09-16 23:50:56,866 - engine - INFO - Valid signal generated for BCHUSDT: BUY at 600.0
+2025-09-16 23:50:56,867 - engine - INFO - Generating signal for XLMUSDT on 4h
+2025-09-16 23:50:57,952 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:50:59,348 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:51:01,752 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:51:01,752 - fetcher - ERROR - Failed to fetch CoinGecko data for XLMUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:51:01,754 - fetcher - WARNING - CoinGecko fetch failed for XLMUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:51:01,755 - fetcher - WARNING - Only got data from 1 source(s) for XLMUSDT
+2025-09-16 23:51:02,544 - engine - INFO - No valid signal parameters found for XLMUSDT
+2025-09-16 23:51:02,545 - persistence - ERROR - Database error: Object of type datetime is not JSON serializable
+2025-09-16 23:51:02,546 - persistence - ERROR - Error saving signal: Object of type datetime is not JSON serializable
+2025-09-16 23:51:02,550 - persistence - ERROR - Database error: Object of type datetime is not JSON serializable
+2025-09-16 23:51:02,551 - persistence - ERROR - Error saving signal: Object of type datetime is not JSON serializable
+2025-09-16 23:57:26,403 - telegram_notify - INFO - Telegram notifications disabled (missing token/chat_id)
+2025-09-16 23:57:26,433 - engine - INFO - Generating signal for BTCUSDT on 4h
+2025-09-16 23:57:35,903 - engine - INFO - Valid signal generated for BTCUSDT: BUY at 116739.99
+2025-09-16 23:57:35,904 - engine - INFO - Generating signal for ETHUSDT on 4h
+2025-09-16 23:57:38,267 - engine - INFO - No valid signal parameters found for ETHUSDT
+2025-09-16 23:57:38,268 - engine - INFO - Generating signal for ADAUSDT on 4h
+2025-09-16 23:57:40,668 - engine - INFO - No valid signal parameters found for ADAUSDT
+2025-09-16 23:57:40,670 - engine - INFO - Generating signal for DOTUSDT on 4h
+2025-09-16 23:57:42,524 - engine - INFO - No valid signal parameters found for DOTUSDT
+2025-09-16 23:57:42,524 - engine - INFO - Generating signal for LINKUSDT on 4h
+2025-09-16 23:57:44,554 - engine - INFO - No valid signal parameters found for LINKUSDT
+2025-09-16 23:57:44,554 - engine - INFO - Generating signal for LTCUSDT on 4h
+2025-09-16 23:57:45,563 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:46,956 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:49,420 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:49,421 - fetcher - ERROR - Failed to fetch CoinGecko data for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:49,423 - fetcher - WARNING - CoinGecko fetch failed for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:49,424 - fetcher - WARNING - Only got data from 1 source(s) for LTCUSDT
+2025-09-16 23:57:50,317 - engine - INFO - No valid signal parameters found for LTCUSDT
+2025-09-16 23:57:50,317 - engine - INFO - Generating signal for BCHUSDT on 4h
+2025-09-16 23:57:51,452 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:52,824 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:55,296 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:55,296 - fetcher - ERROR - Failed to fetch CoinGecko data for BCHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:55,299 - fetcher - WARNING - CoinGecko fetch failed for BCHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:57:55,300 - fetcher - WARNING - Only got data from 1 source(s) for BCHUSDT
+2025-09-16 23:57:58,015 - engine - INFO - Valid signal generated for BCHUSDT: BUY at 600.1
+2025-09-16 23:57:58,016 - engine - INFO - Generating signal for XLMUSDT on 4h
+2025-09-16 23:57:59,113 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:58:00,653 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:58:03,176 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:58:03,177 - fetcher - ERROR - Failed to fetch CoinGecko data for XLMUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:58:03,179 - fetcher - WARNING - CoinGecko fetch failed for XLMUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:58:03,182 - fetcher - WARNING - Only got data from 1 source(s) for XLMUSDT
+2025-09-16 23:58:04,425 - engine - INFO - No valid signal parameters found for XLMUSDT
+2025-09-16 23:59:07,970 - persistence - INFO - Cleaned up 0 old signals
+2025-09-16 23:59:14,369 - persistence - WARNING - No signals to export
+2025-09-16 23:59:34,573 - engine - INFO - Generating signal for BTCUSDT on 4h
+2025-09-16 23:59:40,119 - engine - INFO - Valid signal generated for BTCUSDT: BUY at 116737.17
+2025-09-16 23:59:40,120 - engine - INFO - Generating signal for ETHUSDT on 4h
+2025-09-16 23:59:41,986 - engine - INFO - No valid signal parameters found for ETHUSDT
+2025-09-16 23:59:41,987 - engine - INFO - Generating signal for ADAUSDT on 4h
+2025-09-16 23:59:44,199 - engine - INFO - No valid signal parameters found for ADAUSDT
+2025-09-16 23:59:44,199 - engine - INFO - Generating signal for DOTUSDT on 4h
+2025-09-16 23:59:44,302 - engine - INFO - Generating signal for BTCUSDT on 4h
+2025-09-16 23:59:46,511 - engine - INFO - Generating signal for BTCUSDT on 4h
+2025-09-16 23:59:47,294 - engine - INFO - No valid signal parameters found for DOTUSDT
+2025-09-16 23:59:47,295 - engine - INFO - Generating signal for LINKUSDT on 4h
+2025-09-16 23:59:49,190 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:52,420 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:54,883 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:56,147 - engine - INFO - Valid signal generated for BTCUSDT: BUY at 116737.15
+2025-09-16 23:59:56,148 - engine - INFO - Generating signal for ETHUSDT on 4h
+2025-09-16 23:59:56,770 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:57,898 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:57,899 - fetcher - ERROR - Failed to fetch CoinGecko data for LINKUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:57,900 - fetcher - WARNING - CoinGecko fetch failed for LINKUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:57,901 - fetcher - WARNING - Only got data from 1 source(s) for LINKUSDT
+2025-09-16 23:59:57,905 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:59,291 - engine - INFO - No valid signal parameters found for LINKUSDT
+2025-09-16 23:59:59,292 - engine - INFO - Generating signal for LTCUSDT on 4h
+2025-09-16 23:59:59,338 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:59,339 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:59,339 - fetcher - ERROR - Failed to fetch CoinGecko data for BTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:59,340 - fetcher - WARNING - CoinGecko fetch failed for BTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-16 23:59:59,340 - fetcher - WARNING - Only got data from 1 source(s) for BTCUSDT
+2025-09-17 00:00:00,390 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:01,710 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:01,710 - fetcher - ERROR - Failed to fetch CoinGecko data for ETHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:01,711 - fetcher - WARNING - CoinGecko fetch failed for ETHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:01,711 - fetcher - WARNING - Only got data from 1 source(s) for ETHUSDT
+2025-09-17 00:00:01,806 - engine - INFO - Valid signal generated for BTCUSDT: BUY at 116737.15
+2025-09-17 00:00:01,807 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:01,808 - engine - INFO - Generating signal for ETHUSDT on 4h
+2025-09-17 00:00:03,148 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:03,734 - engine - INFO - No valid signal parameters found for ETHUSDT
+2025-09-17 00:00:03,734 - engine - INFO - Generating signal for ADAUSDT on 4h
+2025-09-17 00:00:04,187 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:04,187 - fetcher - ERROR - Failed to fetch CoinGecko data for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:04,188 - fetcher - WARNING - CoinGecko fetch failed for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:04,188 - fetcher - WARNING - Only got data from 1 source(s) for LTCUSDT
+2025-09-17 00:00:04,557 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:04,726 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:05,022 - engine - INFO - No valid signal parameters found for LTCUSDT
+2025-09-17 00:00:05,022 - engine - INFO - Generating signal for BCHUSDT on 4h
+2025-09-17 00:00:06,154 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:06,723 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:06,925 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:06,925 - fetcher - ERROR - Failed to fetch CoinGecko data for ETHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:06,925 - fetcher - WARNING - CoinGecko fetch failed for ETHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:06,926 - fetcher - WARNING - Only got data from 1 source(s) for ETHUSDT
+2025-09-17 00:00:08,156 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:08,187 - engine - INFO - No valid signal parameters found for ETHUSDT
+2025-09-17 00:00:08,188 - engine - INFO - Generating signal for ADAUSDT on 4h
+2025-09-17 00:00:08,873 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:08,874 - fetcher - ERROR - Failed to fetch CoinGecko data for ADAUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:08,876 - fetcher - WARNING - CoinGecko fetch failed for ADAUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:08,876 - fetcher - WARNING - Only got data from 1 source(s) for ADAUSDT
+2025-09-17 00:00:10,001 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:10,052 - engine - INFO - No valid signal parameters found for ADAUSDT
+2025-09-17 00:00:10,053 - engine - INFO - Generating signal for DOTUSDT on 4h
+2025-09-17 00:00:11,133 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:11,137 - fetcher - ERROR - Failed to fetch CoinGecko data for BCHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:11,140 - fetcher - WARNING - CoinGecko fetch failed for BCHUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=bitcoin-cash&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:11,141 - fetcher - WARNING - Only got data from 1 source(s) for BCHUSDT
+2025-09-17 00:00:11,392 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:12,160 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:14,727 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:14,731 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:14,732 - fetcher - ERROR - Failed to fetch CoinGecko data for ADAUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:14,732 - fetcher - WARNING - CoinGecko fetch failed for ADAUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=cardano&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:14,733 - fetcher - WARNING - Only got data from 1 source(s) for ADAUSDT
+2025-09-17 00:00:15,191 - engine - INFO - Valid signal generated for BCHUSDT: BUY at 600.2
+2025-09-17 00:00:15,192 - engine - INFO - Generating signal for XLMUSDT on 4h
+2025-09-17 00:00:16,267 - engine - INFO - No valid signal parameters found for ADAUSDT
+2025-09-17 00:00:16,268 - engine - INFO - Generating signal for DOTUSDT on 4h
+2025-09-17 00:00:18,419 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:18,419 - fetcher - ERROR - Failed to fetch CoinGecko data for DOTUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:18,420 - fetcher - WARNING - CoinGecko fetch failed for DOTUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:18,421 - fetcher - WARNING - Only got data from 1 source(s) for DOTUSDT
+2025-09-17 00:00:19,395 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:20,469 - engine - INFO - No valid signal parameters found for DOTUSDT
+2025-09-17 00:00:20,470 - engine - INFO - Generating signal for LINKUSDT on 4h
+2025-09-17 00:00:21,053 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:21,427 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:21,478 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:22,740 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:22,768 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:24,072 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:24,072 - fetcher - ERROR - Failed to fetch CoinGecko data for XLMUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:24,073 - fetcher - WARNING - CoinGecko fetch failed for XLMUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=stellar&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:24,073 - fetcher - WARNING - Only got data from 1 source(s) for XLMUSDT
+2025-09-17 00:00:26,428 - engine - INFO - No valid signal parameters found for XLMUSDT
+2025-09-17 00:00:26,993 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:26,994 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:26,994 - fetcher - ERROR - Failed to fetch CoinGecko data for LINKUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:26,995 - fetcher - ERROR - Failed to fetch CoinGecko data for DOTUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:26,995 - fetcher - WARNING - CoinGecko fetch failed for LINKUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:26,996 - fetcher - WARNING - CoinGecko fetch failed for DOTUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=polkadot&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:26,996 - fetcher - WARNING - Only got data from 1 source(s) for LINKUSDT
+2025-09-17 00:00:26,996 - fetcher - WARNING - Only got data from 1 source(s) for DOTUSDT
+2025-09-17 00:00:29,002 - engine - INFO - No valid signal parameters found for LINKUSDT
+2025-09-17 00:00:29,003 - engine - INFO - Generating signal for LTCUSDT on 4h
+2025-09-17 00:00:29,666 - engine - INFO - No valid signal parameters found for DOTUSDT
+2025-09-17 00:00:29,666 - engine - INFO - Generating signal for LINKUSDT on 4h
+2025-09-17 00:00:32,045 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:33,028 - fetcher - WARNING - Request attempt 1 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:33,794 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:36,828 - fetcher - WARNING - Request attempt 2 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:40,753 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:40,754 - fetcher - ERROR - Failed to fetch CoinGecko data for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:40,754 - fetcher - WARNING - CoinGecko fetch failed for LTCUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=litecoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:40,755 - fetcher - WARNING - Only got data from 1 source(s) for LTCUSDT
+2025-09-17 00:00:44,549 - fetcher - WARNING - Request attempt 3 failed: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:44,549 - fetcher - ERROR - Failed to fetch CoinGecko data for LINKUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:44,552 - fetcher - WARNING - CoinGecko fetch failed for LINKUSDT: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/simple/price?ids=chainlink&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true
+2025-09-17 00:00:44,552 - fetcher - WARNING - Only got data from 1 source(s) for LINKUSDT
+2025-09-17 00:00:49,148 - engine - INFO - No valid signal parameters found for LTCUSDT
+2025-09-17 00:00:49,148 - engine - INFO - Generating signal for BCHUSDT on 4h
+2025-09-17 00:00:51,571 - engine - INFO - No valid signal parameters found for LINKUSDT
+2025-09-17 00:00:51,571 - engine - INFO - Generating signal for LTCUSDT on 4h
+2025-09-17 00:01:01,477 - engine - INFO - No valid signal parameters found for LTCUSDT
+2025-09-17 00:01:01,477 - engine - INFO - Generating signal for BCHUSDT on 4h
+2025-09-17 00:01:09,481 - engine - INFO - Valid signal generated for BCHUSDT: BUY at 600.3
+2025-09-17 00:01:09,481 - engine - INFO - Generating signal for XLMUSDT on 4h
+2025-09-17 00:01:35,279 - engine - INFO - No valid signal parameters found for XLMUSDT
+2025-09-17 00:01:39,928 - engine - INFO - Valid signal generated for BCHUSDT: BUY at 600.3
+2025-09-17 00:01:40,706 - engine - INFO - Generating signal for XLMUSDT on 4h
